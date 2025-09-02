@@ -89,7 +89,7 @@ export default function Projects() {
       <div className="max-w-7xl mx-auto px-6">
         {/* Header */}
         <div className="text-center mb-16">
-          <h2 id='head-p' className="text-3xl md:text-5xl lg:text-6xl font-thin text-black mb-4 tracking-wide">
+          <h2 id='head-p' className="text-3xl md:text-5xl lg:text-6xl font-normal md:font-thin text-black mb-4 tracking-wide">
             My Projects
           </h2>
           <div id='line-p' className="w-24 h-px bg-black mx-auto"></div>

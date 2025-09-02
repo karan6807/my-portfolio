@@ -47,7 +47,7 @@ export default function Home() {
             {/* Center content - WITH GSAP ANIMATIONS */}
             <div className="flex-1 flex items-center justify-center px-8">
                 <div className="text-center max-w-4xl">
-                    <h1 className="text-4xl md:text-6xl lg:text-7xl font-thin text-gray-900 leading-tight font-sans tracking-tight" style={{ fontFamily: 'Helvetica Neue, Helvetica, Arial, sans-serif' }}>
+                    <h1 className="text-4xl md:text-6xl lg:text-7xl font-light md:font-thin text-gray-900 leading-tight font-sans tracking-tight" style={{ fontFamily: 'Helvetica Neue, Helvetica, Arial, sans-serif' }}>
                         <span className="head block -mb-2">Building Modern</span>
                         <span className="head block -mb-2 text-gray-800">Web Experiences</span>
                         <span className="head block text-gray-800">That Convert!</span>

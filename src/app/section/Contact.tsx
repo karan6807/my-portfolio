@@ -69,7 +69,7 @@ export default function Contact() {
           {/* Contact Info */}
           <div className="space-y-8">
             <div>
-              <h3 className="text-xl md:text-2xl font-semibold text-gray-900 mb-6">Let's Connect</h3>
+              <h3 className="text-xl md:text-2xl font-bold md:font-semibold text-gray-900 mb-6">Let's Connect</h3>
               <div className="space-y-4">
                 <div className="flex items-center space-x-4">
                   <div className="w-12 h-12 bg-black rounded-full flex items-center justify-center">

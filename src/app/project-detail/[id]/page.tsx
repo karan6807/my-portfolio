@@ -105,7 +105,7 @@ export default function ProjectDetail() {
       {/* Project Content */}
       <div className="max-w-6xl mx-auto px-8 pb-20">
         <div className="mb-12">
-          <h1 className="text-3xl md:text-4xl lg:text-5xl font-thin text-black mb-6">{project.title}</h1>
+          <h1 className="text-3xl md:text-4xl lg:text-5xl font-normal md:font-thin text-black mb-6">{project.title}</h1>
           <p className="text-lg md:text-xl text-gray-600 max-w-3xl">{project.description}</p>
         </div>
 
@@ -130,13 +130,13 @@ export default function ProjectDetail() {
 
         {/* Development Process */}
         <div className="mb-12">
-          <h3 className="text-xl md:text-2xl font-thin text-black mb-6">Development Process</h3>
+          <h3 className="text-xl md:text-2xl font-medium md:font-thin text-black mb-6">Development Process</h3>
           <p className="text-gray-600 leading-relaxed">{project.process}</p>
         </div>
 
         {/* Key Features */}
         <div className="mb-12">
-          <h3 className="text-xl md:text-2xl font-thin text-black mb-6">Key Features</h3>
+          <h3 className="text-xl md:text-2xl font-medium md:font-thin text-black mb-6">Key Features</h3>
           <div className="grid md:grid-cols-2 gap-4">
             {project.features.map((feature, index) => (
               <div key={index} className="flex items-center space-x-3">
@@ -149,7 +149,7 @@ export default function ProjectDetail() {
 
         {/* Challenges & Solutions */}
         <div className="mb-12">
-          <h3 className="text-xl md:text-2xl font-thin text-black mb-6">Challenges & Solutions</h3>
+          <h3 className="text-xl md:text-2xl font-medium md:font-thin text-black mb-6">Challenges & Solutions</h3>
           <div className="space-y-4">
             {project.challenges.map((challenge, index) => (
               <div key={index} className="border-l-2 border-gray-200 pl-4">
@@ -161,7 +161,7 @@ export default function ProjectDetail() {
 
         {/* Technologies */}
         <div className="mb-12">
-          <h3 className="text-xl md:text-2xl font-thin text-black mb-6">Technologies Used</h3>
+          <h3 className="text-xl md:text-2xl font-medium md:font-thin text-black mb-6">Technologies Used</h3>
           <div className="flex flex-wrap gap-3">
             {project.technologies.map((tech, index) => (
               <span 

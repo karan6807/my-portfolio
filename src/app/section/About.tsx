@@ -9,7 +9,7 @@ export default function About() {
       <div className="max-w-6xl mx-auto px-6 py-20">
         {/* Header */}
         <div className="text-center mb-16">
-          <h2 id="heading" className="text-3xl md:text-5xl lg:text-6xl font-thin text-black mb-4 tracking-wide">
+          <h2 id="heading" className="text-3xl md:text-5xl lg:text-6xl font-normal md:font-thin text-black mb-4 tracking-wide">
             About Me
           </h2>
           <div id="line" className="w-24 h-px bg-black mx-auto"></div>
@@ -20,7 +20,7 @@ export default function About() {
           {/* Left Content */}
           <div id="left-content" className="space-y-8">
             <div>
-              <h3 className="text-xl md:text-2xl font-thin text-black mb-6 tracking-wide">
+              <h3 className="text-xl md:text-2xl font-medium md:font-thin text-black mb-6 tracking-wide">
                 Passionate Web Developer
               </h3>
               <p className="text-base md:text-lg text-gray-600 leading-relaxed mb-6">
@@ -35,7 +35,7 @@ export default function About() {
 
             {/* Skills Grid */}
             <div>
-              <h4 className="text-lg md:text-xl font-thin text-black mb-6 tracking-wide">Tech Stack</h4>
+              <h4 className="text-lg md:text-xl font-medium md:font-thin text-black mb-6 tracking-wide">Tech Stack</h4>
               <div className="grid grid-cols-2 md:grid-cols-3 gap-4">
                 {[
                   'HTML5',
